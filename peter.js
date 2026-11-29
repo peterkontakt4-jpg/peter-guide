@@ -63,9 +63,8 @@
       try {
         await eintragen(brevo.url, {
           [f.email || 'EMAIL']: email,
-          [f.vorname || 'FIRSTNAME']: vorname,
+          [f.vorname || 'VORNAME']: vorname,
           [f.quiz || 'QUIZ']: 'guide_' + herkunft,
-          [f.herkunft || 'HERKUNFT']: 'guide_' + herkunft,
         });
         speicher.setzen(true);
         location.href = 'guide?via=anmeldung';
