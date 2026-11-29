@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#020c20">
+<title>Peptid-Guide von Peter Schmidt</title>
+<meta name="description" content="Dosierung, BAC-Wasser und Aufziehen für 32 Peptide, nach Zielen sortiert.">
+<link rel="icon" href="assets/favicon.png">
+<link rel="preload" href="assets/fonts/intertight-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="peter.css?v=3b8d77a6">
+<script src="peter.js?v=3b8d77a6" defer></script>
+</head>
+<body data-seite="anmeldung">
+<header class="band">
+<div class="spalte">
+<div class="pille-zeile"><i></i><a class="pille" href="https://www.youtube.com/@PeterSchmidt09">Peter Schmidt</a><i></i></div>
+<h1 class="titel">Dein Peptid-<br><span class="akz">Guide</span></h1>
+<p class="unter">10 Ziele · 32 Peptide · Dosierung, BAC-Wasser, Aufziehen</p>
+</div>
+</header>
+<main class="spalte">
+
+<section class="karte nur-neu" id="eintragen">
+<p class="eyebrow">Kostenloser Guide</p>
+<h2>Die Dosierungen für 32 Peptide</h2>
+<p class="unterzeile">Nach Zielen sortiert. Zu jedem Peptid siehst du, wie man es nimmt, wie viel BAC-Wasser in das Vial kommt, wie man es aufzieht und wo du es bekommst.<span data-nur-anmeldung> Trag dich ein, dann öffnet sich der Guide sofort.</span></p>
+<form id="anmeldung" class="formular" novalidate data-brevo='{"url": "", "felder": {"email": "EMAIL", "vorname": "FIRSTNAME", "quiz": "QUIZ", "herkunft": "HERKUNFT"}}'>
+<div data-nur-anmeldung>
+<label for="vorname">Vorname</label>
+<input id="vorname" name="vorname" type="text" autocomplete="given-name" placeholder="Dein Vorname" maxlength="60" required>
+<label for="email">E-Mail-Adresse</label>
+<input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="du@beispiel.de" maxlength="254" required>
+<div class="falle" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+<label class="einwilligung"><input type="checkbox" name="consent" required><span>Ich möchte Peters Newsletter zu Peptiden per E-Mail erhalten. Ich bin einverstanden, dass dabei Öffnungen und Klicks ausgewertet werden. Ich kann mich jederzeit über den Link in jeder Mail abmelden. <a href="datenschutz">Datenschutz</a></span></label>
+</div>
+<p id="pause" class="pause" hidden>Die Anmeldung zu meinem Newsletter zieht gerade um und ist kurz pausiert. Der Guide ist trotzdem sofort offen, eine Mail bekommst du in dieser Zeit aber nicht.</p>
+<button class="knopf breit" type="submit">Guide öffnen</button>
+<p class="hinweis" data-nur-anmeldung>Kostenlos. Jederzeit abmeldbar. Bestätigung per E-Mail.</p>
+</form>
+<div id="meldung" class="meldung" role="status" aria-live="polite" hidden></div>
+</section>
+
+<section class="karte nur-dabei">
+<h2>Du bist dabei.</h2>
+<p class="unterzeile">Der Guide ist auf diesem Gerät freigeschaltet.</p>
+<p style="margin-top:14px"><a class="knopf breit" href="guide">Guide öffnen →</a></p>
+<p class="hinweis"><a href="./" data-sperren>Wieder sperren</a></p>
+</section>
+
+
+<h2 class="abschnitt">Das steht drin</h2>
+<p class="unterzeile">Sortiert nach dem, was du vorhast: Fett verlieren, schneller heilen, besser schlafen, gesund älter werden.</p>
+<div class="tabelle">
+<div class="reihe th"><span>Ziel</span><span>Peptide</span></div>
+<div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/abnehmen.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">01</span><b>Abnehmen</b><small>Fett verlieren, weniger Hunger</small></span></span>
+<span class="c2"><ul><li>Retatrutid</li><li>Tirzepatid</li><li>Cagrilintid</li><li><span class="nw">5-Amino-1MQ</span></li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/heilung.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">02</span><b>Heilung und Gelenke</b><small>Sehnen, Verletzungen, nach einer OP</small></span></span>
+<span class="c2"><ul><li><span class="nw">BPC-157</span></li><li><span class="nw">TB-500</span></li><li><span class="nw">BPC-157</span> + <span class="nw">TB-500</span></li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/darm.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">03</span><b>Darm</b><small>Blähbauch, Entzündung, bessere Verdauung</small></span></span>
+<span class="c2"><ul><li>KPV</li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/wachstumshormon.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">04</span><b>Organfett und Wachstums­hormon</b><small>Fett um die Organe, besserer Schlaf, Regeneration</small></span></span>
+<span class="c2"><ul><li>Tesamorelin</li><li><span class="nw">CJC-1295</span> ohne DAC</li><li>Ipamorelin</li><li><span class="nw">CJC-1295</span> ohne DAC + Ipamorelin</li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/haut-haare.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">05</span><b>Haut und Haare</b><small>Straffere Haut, besseres Haarbild</small></span></span>
+<span class="c2"><ul><li><span class="nw">GHK-Cu</span></li><li>Glow</li><li>Klow</li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/energie-langlebigkeit.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">06</span><b>Energie und Lang­lebigkeit</b><small>Mehr Energie, starke Mitochondrien</small></span></span>
+<span class="c2"><ul><li><span class="nw">MOTS-c</span></li><li><span class="nw">SS-31</span></li><li>NAD+</li><li>Cartalax</li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/immunsystem.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">07</span><b>Immun­system</b><small>Seltener krank, schneller wieder fit</small></span></span>
+<span class="c2"><ul><li>Thymalin</li><li>Thymosin <span class="nw">Alpha-1</span></li><li>Glutathion</li><li>VIP</li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/gehirn-schlaf.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">08</span><b>Schlaf und Gehirn</b><small>Besser schlafen, klarer Kopf, mehr Fokus</small></span></span>
+<span class="c2"><ul><li>Epitalon</li><li>Pinealon</li><li>Selank</li><li>Semax</li><li>DSIP</li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/libido-hormone.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">09</span><b>Libido und Hormone</b><small>Lust und Hormonachse</small></span></span>
+<span class="c2"><ul><li><span class="nw">PT-141</span></li><li>Kisspeptin-10</li></ul></span></div><div class="reihe"><span class="c1"><span class="sk" aria-hidden="true"><img src="assets/sk/braeunung.jpg" alt="" width="110" height="110" loading="lazy"></span><span><span class="nr">10</span><b>Bräune</b><small>Bräunerer Look</small></span></span>
+<span class="c2"><ul><li><span class="nw">MT-2</span></li><li><span class="nw">MT-1</span></li></ul></span></div>
+</div>
+
+
+<h2 class="abschnitt">So sieht jedes Peptid aus</h2>
+<p class="unterzeile">Eine Zeile zum Überfliegen. Tippst du sie an, siehst du Dosierung, BAC-Wasser, Aufziehen und den Link zum Shop.</p>
+<div class="karte liste-karte">
+<details class="wirkstoff" open>
+<summary><span class="punkt" aria-hidden="true"></span><span class="txt"><b>Retatrutid</b><small class="kurz">Abnehmen mit weniger Hunger, die stärkste Wahl bei Übergewicht</small></span><span class="auf" aria-hidden="true"></span></summary>
+<div class="mehr">
+<p class="auch">Auch: Reta</p><p class="lbl">So nimmt man es</p><table class='dosis'><tr><th>Phase</th><th>Pro Woche</th><th>Wann weiter</th></tr><tr><td>Start</td><td>0,5 bis 1&nbsp;mg</td><td>Mindestens 2&nbsp;Wochen bleiben</td></tr><tr><td>Nächste Stufen</td><td>2&nbsp;mg, dann 3&nbsp;mg</td><td>Nur wenn du 2&nbsp;Wochen am Stück weniger als 1 % pro Woche verlierst</td></tr><tr><td>Obergrenze</td><td>4&nbsp;mg</td><td>Nie darüber. Vorher eine Pause auf Erhaltungskalorien</td></tr><tr><td>Aufteilen</td><td>Wochendosis halbiert, Montag und Donnerstag</td><td>Bei Übelkeit, Verstopfung oder wenn der Hunger nach 2 bis 3 Tagen zurückkommt</td></tr><tr><td>Absetzen</td><td>Jede Woche 0,5 bis 1&nbsp;mg weniger</td><td>Gleichzeitig Kalorien langsam bis zur Erhaltung hoch</td></tr></table><p class="lbl">Anmischen</p><p>Gib 3&nbsp;ml BAC-Wasser in das 10 mg-Vial. 3&nbsp;ml BAC-Wasser bekommst du im Shop zu jedem Vial gratis dazu.</p><p class="lbl">Aufziehen</p><p>0,5&nbsp;mg = 0,15&nbsp;ml = 15&nbsp;Einheiten · 1&nbsp;mg = 0,3&nbsp;ml = 30&nbsp;Einheiten · 2&nbsp;mg = 0,6&nbsp;ml = 60&nbsp;Einheiten · 3&nbsp;mg = 0,9&nbsp;ml = 90&nbsp;Einheiten · 4&nbsp;mg = 1,2&nbsp;ml = 120&nbsp;Einheiten, also zweimal 60&nbsp;Einheiten aufziehen</p><p class="lbl">Wichtig</p><p>Spritz am besten abends. Dein Ziel pro Woche sind 1 bis 1,5 % von deinem Gewicht, verlierst du mehr, steigerst du nicht.</p><p>Nimmst du Blutdruck- oder Diabetes-Tabletten, behältst du deine Werte am Anfang eng im Blick, weil sie mit Reta schnell sinken können.</p>
+<a class="kauf" href="https://peptidebestellung.de/shop/retatrutide?utm_source=peter-schmidt&utm_medium=guide">Retatrutid im Shop ansehen →</a><a class="kauf zweit" href="https://peptidebestellung.de/shop/retatrutide-pen?utm_source=peter-schmidt&utm_medium=guide">Auch als fertiger Pen →</a>
+</div>
+</details>
+
+</div>
+
+<section class="karte nur-neu mitte">
+<h2>32 Peptide, 10 Ziele, alles auf einer Seite</h2>
+<p style="margin-top:14px"><a class="knopf breit" href="#eintragen">Guide kostenlos öffnen</a></p>
+</section>
+</main>
+<footer class="fuss">
+<div class="spalte">
+<div class="basics"><i></i><strong>Kein Peptid ersetzt die <span class="akz">Basics.</span></strong><i></i></div>
+<p class="basics-unter">Schritte, Training und Ernährung müssen sitzen.</p>
+<p class="recht">Nur für Erwachsene und ausschließlich zu Bildungs- und Informationszwecken. Keine medizinische Beratung, keine Diagnose, keine Behandlungsempfehlung. Die Dosierungen sind Erfahrungswerte.</p>
+<nav aria-label="Rechtliche Informationen"><a href="impressum">Impressum</a><a href="datenschutz">Datenschutz</a></nav>
+</div>
+</footer>
+</body>
+</html>
